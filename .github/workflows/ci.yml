@@ -34,6 +34,7 @@ jobs:
         if: always()
         with:
           path: crates
+          version: 0.3.29
 
       - name: setup development environment
         uses: ./.github/actions/devenv # zizmor: ignore[self-repository] the pinned actionlint cannot parse the $/ form yet
